@@ -1,0 +1,23 @@
+[project]
+name = "claudearchitechcoursemcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhi", email = "133625954+Abhir12345@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "anthropic>=2.25.0",
+    "fastmcp>=4.2.11",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+claudearchitechcoursemcp = "claudearchitechcoursemcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
