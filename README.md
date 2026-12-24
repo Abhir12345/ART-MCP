@@ -81,3 +81,14 @@ Draw a 1200x800 night landscape with 20 houses and 6 horses.
 | `people` | 5 | up to 200 |
 | `horses` | 4 | up to 200 |
 | `filename` | `landscape` | reusing a name overwrites the files |
+
+## Tool: `rgb_gradient_overlay`
+
+Adds a random two-color gradient over an existing image using overlay blending.
+
+| Parameter | Default | Notes |
+|---|---|---|
+| `image_path` | required | path to the input image; converted to RGB, so transparency is dropped |
+| `opacity` | 0.3 | effect strength: 0 (none) to 1 (full); range is not enforced |
+
+Colors and gradient direction (between horizontal and vertical) are random on every call.
